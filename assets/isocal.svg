@@ -2,9 +2,9 @@
 <rect x=".5" y=".5" width="774" height="613" rx="10" fill="#0b0709" stroke="#3a1a22"/>
 <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
 <text x="24" y="34" font-size="16" font-weight="700" fill="#e9dfe1">SuspiciousChip — contributions, last year</text>
-<text x="24" y="62" font-size="26" font-weight="700" fill="#d63d58">246</text>
+<text x="24" y="62" font-size="26" font-weight="700" fill="#d63d58">249</text>
 <text x="94" y="62" font-size="11" fill="#9a8589">commits, PRs, issues &amp; reviews</text>
-<text x="751" y="34" text-anchor="end" font-size="11" fill="#9a8589">current streak 1d · longest 8d · busiest day 30</text>
+<text x="751" y="34" text-anchor="end" font-size="11" fill="#9a8589">current streak 3d · longest 8d · busiest day 30</text>
 <polygon points="108.9,124.0 751.4,495.0 666.6,544.0 24.0,173.0" fill="#2a1318" fill-opacity="0.55"/>
 <polygon points="498.8,356.6 509.0,362.5 509.0,367.9 498.8,362.0" fill="#310e16" fill-opacity="1"/>
 <polygon points="519.1,356.6 509.0,362.5 509.0,367.9 519.1,362.0" fill="#43131e" fill-opacity="1"/>
@@ -27,9 +27,9 @@
 <polygon points="595.8,423.8 606.0,429.7 606.0,437.9 595.8,432.0" fill="#310e16" fill-opacity="1"/>
 <polygon points="616.1,423.8 606.0,429.7 606.0,437.9 616.1,432.0" fill="#43131e" fill-opacity="1"/>
 <polygon points="606.0,417.9 616.1,423.8 606.0,429.7 595.8,423.8" fill="#5a1a28" fill-opacity="1"/>
-<polygon points="559.4,430.8 569.6,436.7 569.6,444.9 559.4,439.0" fill="#310e16" fill-opacity="1"/>
-<polygon points="579.8,430.8 569.6,436.7 569.6,444.9 579.8,439.0" fill="#43131e" fill-opacity="1"/>
-<polygon points="569.6,424.9 579.8,430.8 569.6,436.7 559.4,430.8" fill="#5a1a28" fill-opacity="1"/>
+<polygon points="559.4,433.6 569.6,439.5 569.6,444.9 559.4,439.0" fill="#310e16" fill-opacity="1"/>
+<polygon points="579.8,433.6 569.6,439.5 569.6,444.9 579.8,439.0" fill="#43131e" fill-opacity="1"/>
+<polygon points="569.6,427.7 579.8,433.6 569.6,439.5 559.4,433.6" fill="#5a1a28" fill-opacity="1"/>
 <polygon points="583.6,433.6 593.8,439.5 593.8,444.9 583.6,439.0" fill="#310e16" fill-opacity="1"/>
 <polygon points="604.0,433.6 593.8,439.5 593.8,444.9 604.0,439.0" fill="#43131e" fill-opacity="1"/>
 <polygon points="593.8,427.7 604.0,433.6 593.8,439.5 583.6,433.6" fill="#5a1a28" fill-opacity="1"/>
@@ -138,12 +138,18 @@
 <polygon points="680.6,503.6 690.8,509.5 690.8,514.9 680.6,509.0" fill="#310e16" fill-opacity="1"/>
 <polygon points="701.0,503.6 690.8,509.5 690.8,514.9 701.0,509.0" fill="#43131e" fill-opacity="1"/>
 <polygon points="690.8,497.7 701.0,503.6 690.8,509.5 680.6,503.6" fill="#5a1a28" fill-opacity="1"/>
+<polygon points="704.9,503.6 715.1,509.5 715.1,514.9 704.9,509.0" fill="#310e16" fill-opacity="1"/>
+<polygon points="725.3,503.6 715.1,509.5 715.1,514.9 725.3,509.0" fill="#43131e" fill-opacity="1"/>
+<polygon points="715.1,497.7 725.3,503.6 715.1,509.5 704.9,503.6" fill="#5a1a28" fill-opacity="1"/>
 <polygon points="620.0,506.4 630.2,512.3 630.2,521.9 620.0,516.0" fill="#310e16" fill-opacity="1"/>
 <polygon points="640.4,506.4 630.2,512.3 630.2,521.9 640.4,516.0" fill="#43131e" fill-opacity="1"/>
 <polygon points="630.2,500.5 640.4,506.4 630.2,512.3 620.0,506.4" fill="#5a1a28" fill-opacity="1"/>
 <polygon points="644.3,509.2 654.4,515.1 654.4,521.9 644.3,516.0" fill="#310e16" fill-opacity="1"/>
 <polygon points="664.6,509.2 654.4,515.1 654.4,521.9 664.6,516.0" fill="#43131e" fill-opacity="1"/>
 <polygon points="654.4,503.3 664.6,509.2 654.4,515.1 644.3,509.2" fill="#5a1a28" fill-opacity="1"/>
+<polygon points="692.8,506.4 702.9,512.3 702.9,521.9 692.8,516.0" fill="#310e16" fill-opacity="1"/>
+<polygon points="713.1,506.4 702.9,512.3 702.9,521.9 713.1,516.0" fill="#43131e" fill-opacity="1"/>
+<polygon points="702.9,500.5 713.1,506.4 702.9,512.3 692.8,506.4" fill="#5a1a28" fill-opacity="1"/>
 <polygon points="632.1,516.2 642.3,522.1 642.3,528.9 632.1,523.0" fill="#310e16" fill-opacity="1"/>
 <polygon points="652.5,516.2 642.3,522.1 642.3,528.9 652.5,523.0" fill="#43131e" fill-opacity="1"/>
 <polygon points="642.3,510.3 652.5,516.2 642.3,522.1 632.1,516.2" fill="#5a1a28" fill-opacity="1"/>
