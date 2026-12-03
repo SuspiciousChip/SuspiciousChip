@@ -2,7 +2,7 @@
 <rect x=".5" y=".5" width="774" height="613" rx="10" fill="#0b0709" stroke="#3a1a22"/>
 <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
 <text x="24" y="34" font-size="16" font-weight="700" fill="#e9dfe1">SuspiciousChip — contributions, last year</text>
-<text x="24" y="62" font-size="26" font-weight="700" fill="#d63d58">260</text>
+<text x="24" y="62" font-size="26" font-weight="700" fill="#d63d58">261</text>
 <text x="94" y="62" font-size="11" fill="#9a8589">commits, PRs, issues &amp; reviews</text>
 <text x="751" y="34" text-anchor="end" font-size="11" fill="#9a8589">current streak 4d · longest 8d · busiest day 30</text>
 <polygon points="108.9,124.0 751.4,495.0 666.6,544.0 24.0,173.0" fill="#2a1318" fill-opacity="0.55"/>
@@ -153,9 +153,9 @@
 <polygon points="632.1,516.2 642.3,522.1 642.3,528.9 632.1,523.0" fill="#310e16" fill-opacity="1"/>
 <polygon points="652.5,516.2 642.3,522.1 642.3,528.9 652.5,523.0" fill="#43131e" fill-opacity="1"/>
 <polygon points="642.3,510.3 652.5,516.2 642.3,522.1 632.1,516.2" fill="#5a1a28" fill-opacity="1"/>
-<polygon points="680.6,514.8 690.8,520.7 690.8,528.9 680.6,523.0" fill="#310e16" fill-opacity="1"/>
-<polygon points="701.0,514.8 690.8,520.7 690.8,528.9 701.0,523.0" fill="#43131e" fill-opacity="1"/>
-<polygon points="690.8,508.9 701.0,514.8 690.8,520.7 680.6,514.8" fill="#5a1a28" fill-opacity="1"/>
+<polygon points="680.6,513.4 690.8,519.3 690.8,528.9 680.6,523.0" fill="#310e16" fill-opacity="1"/>
+<polygon points="701.0,513.4 690.8,519.3 690.8,528.9 701.0,523.0" fill="#43131e" fill-opacity="1"/>
+<polygon points="690.8,507.5 701.0,513.4 690.8,519.3 680.6,513.4" fill="#5a1a28" fill-opacity="1"/>
 <text x="24.0" y="191.0" font-size="11" fill="#9a8589">Nov</text>
 <text x="36.1" y="198.0" font-size="11" fill="#9a8589">Dec</text>
 <text x="84.6" y="226.0" font-size="11" fill="#9a8589">Jan</text>
