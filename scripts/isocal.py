@@ -52,7 +52,7 @@ def build(total, weeks, stats):
     # base slab
     svg.append(poly([P(0, 0), P(W, 0), P(W, 7), P(0, 7)], RAMP[0], .55))
 
-    # bars, back to front
+    # Buildings, back to front
     cells = []
     for w, wk in enumerate(weeks):
         for d in wk["contributionDays"]:
@@ -66,13 +66,35 @@ def build(total, weeks, stats):
         h = 4 + (c / peak) * (MAXH - 4)
         w0, w1, d0, d1 = w + inset, w + 1 - inset, d + inset, d + 1 - inset
 
-        def up(p):
-            return p[0], p[1] - h
+        def corner(week, day, elevation):
+            x, y = P(week, day)
+            return x, y - elevation
 
-        top_f = [up(P(w0, d0)), up(P(w1, d0)), up(P(w1, d1)), up(P(w0, d1))]
-        left = [up(P(w0, d1)), up(P(w1, d1)), P(w1, d1), P(w0, d1)]
-        right = [up(P(w1, d0)), up(P(w1, d1)), P(w1, d1), P(w1, d0)]
-        svg += [poly(left, shade(color, .55)), poly(right, shade(color, .75)), poly(top_f, color)]
+        def tower(a, b, f, g, base, roof):
+            def face(points, color):
+                svg.append(poly([corner(*point) for point in points], color))
+
+            face([(a, g, roof), (b, g, roof), (b, g, base), (a, g, base)], shade(color, .55))
+            face([(b, f, roof), (b, g, roof), (b, g, base), (b, f, base)], shade(color, .75))
+            face([(a, f, roof), (b, f, roof), (b, g, roof), (a, g, roof)], color)
+
+        tower(w0, w1, d0, d1, 0, h)
+
+        # Align the windows to the two visible walls.
+        for floor in range(4, int(h) - 3, 6):
+            for offset in (.18, .51):
+                a, b = w0 + offset, w0 + offset + .15
+                f, g = d0 + offset, d0 + offset + .15
+                light = "#ffe2b0"
+                svg.append(poly([corner(a, d1, floor), corner(b, d1, floor),
+                                 corner(b, d1, floor + 2.4), corner(a, d1, floor + 2.4)],
+                                light, .82))
+                svg.append(poly([corner(w1, f, floor), corner(w1, g, floor),
+                                 corner(w1, g, floor + 2.4), corner(w1, f, floor + 2.4)],
+                                light, .48))
+
+        if h >= 19:
+            tower(w0 + .22, w1 - .22, d0 + .22, d1 - .22, h, h + 3)
 
     # month labels under the front edge (never collide with bars)
     last = None
