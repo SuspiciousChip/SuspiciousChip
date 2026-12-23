@@ -2,7 +2,7 @@
 <rect x=".5" y=".5" width="774" height="613" rx="10" fill="#0b0709" stroke="#3a1a22"/>
 <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
 <text x="24" y="34" font-size="16" font-weight="700" fill="#e9dfe1">SuspiciousChip — contributions, last year</text>
-<text x="24" y="62" font-size="26" font-weight="700" fill="#d63d58">349</text>
+<text x="24" y="62" font-size="26" font-weight="700" fill="#d63d58">350</text>
 <text x="94" y="62" font-size="11" fill="#9a8589">commits, PRs, issues &amp; reviews</text>
 <text x="751" y="34" text-anchor="end" font-size="11" fill="#9a8589">current streak 5d · longest 8d · busiest day 30</text>
 <polygon points="108.9,124.0 751.4,495.0 666.6,544.0 24.0,173.0" fill="#2a1318" fill-opacity="0.55"/>
@@ -462,13 +462,17 @@
 <polygon points="698.8,506.3 697.0,507.3 697.0,504.9 698.8,503.9" fill="#ffe2b0" fill-opacity="0.48"/>
 <polygon points="686.8,508.6 688.6,509.6 688.6,507.2 686.8,506.2" fill="#ffe2b0" fill-opacity="0.82"/>
 <polygon points="694.8,508.6 693.0,509.6 693.0,507.2 694.8,506.2" fill="#ffe2b0" fill-opacity="0.48"/>
-<polygon points="704.9,495.2 715.1,501.1 715.1,514.9 704.9,509.0" fill="#310e16" fill-opacity="1"/>
-<polygon points="725.3,495.2 715.1,501.1 715.1,514.9 725.3,509.0" fill="#43131e" fill-opacity="1"/>
-<polygon points="715.1,489.3 725.3,495.2 715.1,501.1 704.9,495.2" fill="#5a1a28" fill-opacity="1"/>
+<polygon points="704.9,493.8 715.1,499.7 715.1,514.9 704.9,509.0" fill="#4d131e" fill-opacity="1"/>
+<polygon points="725.3,493.8 715.1,499.7 715.1,514.9 725.3,509.0" fill="#691b2a" fill-opacity="1"/>
+<polygon points="715.1,487.9 725.3,493.8 715.1,499.7 704.9,493.8" fill="#8c2438" fill-opacity="1"/>
 <polygon points="707.1,506.3 708.9,507.3 708.9,504.9 707.1,503.9" fill="#ffe2b0" fill-opacity="0.82"/>
 <polygon points="723.1,506.3 721.3,507.3 721.3,504.9 723.1,503.9" fill="#ffe2b0" fill-opacity="0.48"/>
 <polygon points="711.1,508.6 712.9,509.6 712.9,507.2 711.1,506.2" fill="#ffe2b0" fill-opacity="0.82"/>
 <polygon points="719.1,508.6 717.3,509.6 717.3,507.2 719.1,506.2" fill="#ffe2b0" fill-opacity="0.48"/>
+<polygon points="707.1,500.3 708.9,501.3 708.9,498.9 707.1,497.9" fill="#ffe2b0" fill-opacity="0.82"/>
+<polygon points="723.1,500.3 721.3,501.3 721.3,498.9 723.1,497.9" fill="#ffe2b0" fill-opacity="0.48"/>
+<polygon points="711.1,502.6 712.9,503.6 712.9,501.2 711.1,500.2" fill="#ffe2b0" fill-opacity="0.82"/>
+<polygon points="719.1,502.6 717.3,503.6 717.3,501.2 719.1,500.2" fill="#ffe2b0" fill-opacity="0.48"/>
 <polygon points="620.0,509.2 630.2,515.1 630.2,521.9 620.0,516.0" fill="#310e16" fill-opacity="1"/>
 <polygon points="640.4,509.2 630.2,515.1 630.2,521.9 640.4,516.0" fill="#43131e" fill-opacity="1"/>
 <polygon points="630.2,503.3 640.4,509.2 630.2,515.1 620.0,509.2" fill="#5a1a28" fill-opacity="1"/>
